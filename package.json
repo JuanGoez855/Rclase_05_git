@@ -1,0 +1,23 @@
+{
+  "name": "rclase_05_git",
+  "version": "1.0.0",
+  "description": "\"# Mi proyecto\" \r \"nueva linea\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuanGoez855/Rclase_05_git.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JuanGoez855/Rclase_05_git/issues"
+  },
+  "homepage": "https://github.com/JuanGoez855/Rclase_05_git#readme",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
